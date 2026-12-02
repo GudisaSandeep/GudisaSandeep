@@ -1,329 +1,242 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:00F5FF,50:6A5ACD,100:FF00FF&text=Sandeep%20Gudisa&fontSize=60&fontColor=ffffff&fontAlignY=40&animation=fadeIn"/>
+
+<h1>👋 Hello, I'm Sandeep Gudisa</h1>
+
+<h3>🚀 AI Engineer • Computer Vision • Generative AI • Full Stack Developer</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=750&lines=Building+AI+Products;Computer+Vision+Engineer;Generative+AI+Developer;LLMs+%7C+AI+Agents+%7C+Automation;Always+Learning+New+Technologies"/>
+
+</div>
+
+---
+
+# 🌌 About Me
+
+I'm a Final Year **B.Tech Artificial Intelligence & Machine Learning** student passionate about building intelligent software that solves real-world problems.
+
+I love creating products at the intersection of:
+
+- 🤖 Artificial Intelligence
+- 🧠 Large Language Models (LLMs)
+- 👁️ Computer Vision
+- ⚡ AI Agents
+- 🌐 Full Stack Development
+- 🔥 Browser Automation
+
+Currently I'm building **Fixyt**, an AI-powered visual browser automation platform that enables users to automate websites without writing code.
+
+---
+
+# 🚀 What I'm Working On
+
+### 🟢 Fixyt
+
+An AI-powered Browser Automation Platform
+
+### Current Focus
+
+- AI Agents
+- Browser Automation
+- Computer Vision
+- Generative AI
+- Chrome Extensions
+- Workflow Automation
+- Full Stack AI Applications
+
+---
+
+# ⚙️ Tech Stack
+
+## Languages
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python,cpp,javascript,typescript"/>
+
+</p>
+
+## AI & Machine Learning
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
+
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/YOLO-red?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/LangChain-00C853?style=for-the-badge"/>
+
+</p>
+
+## Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind"/>
+
+</p>
+
+## Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask"/>
+
+</p>
+
+## Database
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql"/>
+
+</p>
+
+## Cloud & DevOps
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,docker,azure,linux,github,vscode"/>
+
+</p>
+
+---
+
+# 🌟 Featured Projects
+
+## 🚀 Fixyt
+
+AI-powered Visual Browser Automation Platform.
+
+- AI Agents
+- Browser Automation
+- Visual Workflows
+- Chrome Extension
+- Workflow Builder
+
+---
+
+## 🌍 AI Universal Translator
+
+Real-time multilingual speech translation powered by AI.
+
+Technologies:
+
+- Transformers
+- Speech Recognition
+- NLP
+- LLMs
+
+---
+
+## 👁️ Computer Vision Projects
+
+Projects involving:
+
+- Object Detection
+- Face Recognition
+- Gesture Recognition
+- Image Processing
+- Video Intelligence
+
+---
+
+## 🤖 Generative AI
+
+Applications using:
+
+- GPT
+- Gemini
+- RAG
+- AI Agents
+- LLM Workflows
+
+---
+
+# 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=00FF41" width="100%"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=GudisaSandeep&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<h1> SANDEEP GUDISA </h1>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GudisaSandeep&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<samp>
-AI RESEARCH & ENGINEERING<br>
-Agentic AI · Computer Vision · Intelligent Systems
-</samp>
-
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=750&lines=%24+initializing+research+environment...;%24+exploring+intelligent+systems...;%24+building+autonomous+AI+agents...;%24+research.+experiment.+iterate." />
+</div>
 
 <br>
 
-<img src="https://img.shields.io/badge/STATUS-RESEARCHING-00FF41?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-00FF41?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/ENV-LINUX-00FF41?style=flat-square&logo=linux&labelColor=0D1117"/>
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=00FF41" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=GudisaSandeep&theme=tokyonight&hide_border=true"/>
 
 </div>
 
-## `01 // IDENTITY`
-
-```bash
-sandeep@research-lab:~$ whoami
-
-Name       : Sandeep Gudisa
-Role       : AI Engineer & Aspiring Researcher
-Education  : B.Tech - Artificial Intelligence & Machine Learning
-Status     : Final Year Undergraduate
-Domain     : Artificial Intelligence
-Focus      : Autonomous & Intelligent Systems
-Location   : India
-```
-
-I am an AI engineering student interested in understanding,
-designing, and developing intelligent computational systems.
-
-My interests lie at the intersection of machine learning,
-multimodal intelligence, autonomous agents, and human-computer
-interaction.
-
-Currently developing **Fixyt**, an AI-powered visual browser
-automation platform that aims to simplify how humans interact
-with the web.
-
-> Research. Experiment. Build. Iterate.
-
 ---
 
-## `02 // RESEARCH INTERESTS`
-
-```text
-research/
-│
-├── artificial_intelligence/
-│   ├── large_language_models
-│   ├── generative_ai
-│   └── multimodal_learning
-│
-├── agentic_systems/
-│   ├── autonomous_agents
-│   ├── multi_agent_architectures
-│   ├── tool_calling
-│   └── model_context_protocol
-│
-├── computer_vision/
-│   ├── object_detection
-│   ├── visual_understanding
-│   └── real_time_perception
-│
-├── intelligent_automation/
-│   ├── browser_agents
-│   ├── visual_workflow_execution
-│   └── human_computer_interaction
-│
-└── applied_machine_learning/
-    ├── retrieval_augmented_generation
-    ├── natural_language_processing
-    └── distributed_ai_systems
-```
-
----
-
-## `03 // ACTIVE RESEARCH & DEVELOPMENT`
-
-### `[PROJECT_001] FIXYT`
-
-<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-00FF41?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/DOMAIN-AGENTIC_AI-161B22?style=flat-square"/>
-<img src="https://img.shields.io/badge/TYPE-APPLIED_AI-161B22?style=flat-square"/>
-
-**AI-Powered Visual Browser Automation**
-
-Fixyt explores how autonomous AI agents can understand,
-interact with, and execute complex workflows within web
-environments without requiring users to write code.
-
-```yaml
-project: Fixyt
-domain: Intelligent Browser Automation
-status: Active Development
-
-research_focus:
-  - Autonomous browser agents
-  - Visual understanding of web interfaces
-  - Human-AI interaction
-  - Natural language workflow execution
-  - No-code automation
-
-engineering:
-  - Chrome Extensions
-  - Computer Vision
-  - Large Language Models
-  - Workflow Orchestration
-  - Full Stack AI Systems
-```
-
-**Research Question**
-
-> How can AI agents understand web environments and translate
-> human intent into reliable, executable browser workflows?
-
----
-
-### `[PROJECT_002] AI UNIVERSAL TRANSLATOR`
-
-<img src="https://img.shields.io/badge/DOMAIN-SPEECH_%26_NLP-161B22?style=flat-square"/>
-
-Exploring real-time multilingual communication through
-AI-powered speech recognition and language translation.
-
-```text
-Focus Areas:
-  ├── Speech Recognition
-  ├── Transformer Architectures
-  ├── Natural Language Processing
-  ├── Large Language Models
-  └── Real-Time Translation
-```
-
----
-
-### `[PROJECT_003] COMPUTER VISION`
-
-<img src="https://img.shields.io/badge/DOMAIN-VISUAL_INTELLIGENCE-161B22?style=flat-square"/>
-
-Experiments in enabling machines to perceive and interpret
-visual information.
-
-```text
-Experiments:
-  ├── Object Detection
-  ├── Face Recognition
-  ├── Gesture Recognition
-  ├── Image Processing
-  └── Video Intelligence
-```
-
----
-
-### `[PROJECT_004] GENERATIVE AI SYSTEMS`
-
-<img src="https://img.shields.io/badge/DOMAIN-LLM_SYSTEMS-161B22?style=flat-square"/>
-
-Building applications around foundation models,
-context-aware retrieval, and intelligent agent workflows.
-
-```text
-Areas of Exploration:
-  ├── GPT & Gemini
-  ├── Retrieval-Augmented Generation
-  ├── AI Agents
-  ├── LLM Orchestration
-  └── Context-Aware AI Applications
-```
-
----
-
-## `04 // TECHNICAL ENVIRONMENT`
+# 📈 Contribution Graph
 
 <div align="center">
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Programming** | <img src="https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark"/> |
-| **Machine Learning** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark"/> |
-| **LLM Engineering** | `LangChain` `RAG` `GPT` `Gemini` |
-| **Computer Vision** | `YOLO` `OpenCV` |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind&theme=dark"/> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark"/> |
-| **Data Systems** | <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark"/> |
-| **Infrastructure** | <img src="https://skillicons.dev/icons?i=linux,docker,git,azure,github,vscode&theme=dark"/> |
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=GudisaSandeep&theme=tokyo-night&hide_border=true"/>
 
 </div>
 
 ---
 
-## `05 // RESEARCH ROADMAP`
+# 🏆 Achievements
 
-```bash
-sandeep@research-lab:~$ cat research_roadmap.log
-
-[ ACTIVE ] Large Language Models
-[ ACTIVE ] Autonomous AI Agents
-[ ACTIVE ] Browser Automation
-[ ACTIVE ] Computer Vision
-[ ACTIVE ] Retrieval-Augmented Generation
-
-[ LEARNING ] Model Context Protocol (MCP)
-[ LEARNING ] Multi-Agent Architectures
-[ LEARNING ] Distributed AI Systems
-
-[ OBJECTIVE ] Develop reliable autonomous AI systems
-[ OBJECTIVE ] Explore emerging AI research
-[ OBJECTIVE ] Contribute to open-source AI
-```
+- 🥈 Smart India Hackathon 2024 — National Runner-Up
+- 🏅 Microsoft Engage Participant
+- 🤖 Built AI-powered Full Stack Applications
+- 🌍 Passionate Open Source Contributor
+- 🚀 Exploring AI Agents & Automation
 
 ---
 
-## `06 // MILESTONES`
+# 📚 Currently Learning
 
 ```text
-> Smart India Hackathon 2024
-  └── National Runner-Up
+✓ AI Agents
 
-> Microsoft Engage
-  └── Participant
+✓ Browser Automation
 
-> Applied Artificial Intelligence
-  └── AI-powered full stack applications
+✓ Large Language Models
 
-> Open Source
-  └── Contribution & continuous learning
+✓ Retrieval-Augmented Generation
 
-> Agentic AI
-  └── Active exploration and development
+✓ MCP (Model Context Protocol)
+
+✓ Distributed AI Systems
+
+✓ Multi-Agent Architectures
 ```
 
 ---
 
-## `07 // DEVELOPMENT TELEMETRY`
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=GudisaSandeep&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&ring_color=00FF41"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GudisaSandeep&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9"/>
-
-<br><br>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=GudisaSandeep&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"/>
-
-</div>
-
----
-
-## `08 // CONTRIBUTION ACTIVITY`
-
-<div align="center">
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=GudisaSandeep&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=00FF41&hide_border=true"/>
-
-</div>
-
----
-
-## `09 // RESEARCH PHILOSOPHY`
-
-```python
-class Researcher:
-
-    def __init__(self):
-        self.name = "Sandeep Gudisa"
-        self.domain = "Artificial Intelligence"
-
-        self.interests = [
-            "Agentic AI",
-            "Computer Vision",
-            "Large Language Models",
-            "Intelligent Systems"
-        ]
-
-    def research(self):
-        return self.observe()
-
-    def experiment(self):
-        return self.validate()
-
-    def build(self):
-        return self.iterate()
-
-    def mission(self):
-        return "Build intelligence that simplifies complexity."
-```
-
-I believe meaningful AI development begins with curiosity,
-is strengthened through experimentation, and creates value
-through practical engineering.
-
----
-
-## `10 // ESTABLISH CONNECTION`
+# 📫 Connect With Me
 
 <div align="center">
 
 <a href="https://linkedin.com/in/sandeep-gudisa">
-<img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF41"/>
+
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+
 </a>
 
 <a href="https://github.com/GudisaSandeep">
-<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00FF41"/>
+
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+
 </a>
 
 <a href="https://www.youtube.com/@AIProgrammingTelugu">
-<img src="https://img.shields.io/badge/YOUTUBE-0D1117?style=for-the-badge&logo=youtube&logoColor=00FF41"/>
+
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+
 </a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=GudisaSandeep&label=PROFILE+VISITORS&color=00aa41&style=flat-square"/>
 
 </div>
 
@@ -331,24 +244,10 @@ through practical engineering.
 
 <div align="center">
 
-<samp>
-
-`[ SYSTEM ONLINE ]`
-
-`[ RESEARCH IN PROGRESS ]`
-
-`[ CONTINUOUS LEARNING ENABLED ]`
+### ⚡ "Building intelligent software that makes technology feel effortless."
 
 <br>
 
-**Understanding Intelligence. Engineering Possibilities.**
-
-<br>
-
-`root@research-lab:~# █`
-
-</samp>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=00FF41" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=160&color=0:00F5FF,50:6A5ACD,100:FF00FF"/>
 
 </div>
